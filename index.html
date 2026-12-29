@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="bn-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ᴢᴇɴ•ᴇʟɪᴛᴇ Guild</title>
+<meta name="claude:search" content="Website for the ZEN X ELITE Free Fire guild. Visitors read the guild rules, copy the guild UID, see how to join and send an application on WhatsApp. Deep plum and gold design.">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f3fa;--card:#fff;--ink:#1d1230;--soft:#63577a;--gold:#8a6100;--line:#d9cfe8;--btn:#f2bd45;--btnink:#231400;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#160c28;--card:#22143b;--ink:#f4efff;--soft:#b9acd4;--gold:#f2bd45;--line:#412c66;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#160c28;--card:#22143b;--ink:#f4efff;--soft:#b9acd4;--gold:#f2bd45;--line:#412c66;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 'Chakra Petch',system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:0 20px 48px}
+header{text-align:center;padding:56px 0 24px}
+.crest{width:180px;height:200px;margin:0 auto 24px;display:grid;place-items:center;background:var(--btn);clip-path:polygon(50% 0,100% 18%,92% 72%,50% 100%,8% 72%,0 18%)}
+.crest span{width:164px;height:184px;display:grid;place-items:center;clip-path:inherit;background:#2a1650;color:#f2bd45;font-size:54px;font-weight:700}
+h1{font-size:clamp(34px,10vw,56px);line-height:1.1;margin:0}
+header p{color:var(--soft);margin:10px 0 24px}
+h2{color:var(--gold);margin:44px 0 12px;font-size:26px}
+.btn{display:inline-block;background:var(--btn);color:var(--btnink);border:0;border-radius:4px;padding:12px 22px;font:700 17px 'Chakra Petch',system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.uid{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:var(--card);border:2px solid var(--gold);padding:16px}
+.uid b{font-size:24px}
+ol{padding-left:24px;margin:0}
+li{padding:10px 0;border-bottom:1px solid var(--line)}
+li::marker{color:var(--gold);font-weight:700}
+label{display:block;margin:12px 0 4px}
+input{width:100%;padding:12px;font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:4px}
+form .btn{width:100%;margin-top:18px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+footer{text-align:center;color:var(--soft);margin-top:44px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="crest" aria-hidden="true"><span>ZxE</span></div>
+<h1>ᴢᴇɴ&nbsp;&nbsp;&nbsp;x&nbsp;&nbsp;&nbsp;ᴇʟɪᴛᴇ</h1>
+<p>Free Fire guild. Eksathe kheli, eksathe jiti.</p>
+<a class="btn" href="#join">Guild e join korun</a>
+</header>
+
+<h2>গিল্ডের নিয়ম</h2>
+<ol>
+<li>সবার সাথে ভদ্র ব্যবহার করবেন। গালি বা অপমান করা যাবে না।</li>
+<li>হ্যাক, বট, প্যানেল বা কোনো চিট ব্যবহার করলে সাথে সাথে রিমুভ করা হবে।</li>
+<li>প্রতিদিন অ্যাক্টিভ থাকার এবং গিল্ড মিশন খেলার চেষ্টা করবেন।</li>
+<li>৫ দিনের বেশি ইনঅ্যাক্টিভ থাকলে আগে থেকে লিডারকে জানাবেন।</li>
+<li>গিল্ড ওয়ার ও টুর্নামেন্টে সময়মতো যোগ দেবেন।</li>
+<li>অন্য গিল্ডের প্রচার বা স্প্যাম করা যাবে না।</li>
+<li>নিজের পাসওয়ার্ড বা OTP কাউকে দেবেন না, লিডার চাইলেও না।</li>
+<li>লিডার ও অফিসারদের চূড়ান্ত সিদ্ধান্ত মানতে হবে।</li>
+</ol>
+
+<h2 id="join">Kivabe join korben</h2>
+<div class="uid"><div>Guild UID<br><b id="uid"></b></div><button class="btn" type="button" id="copy">UID copy korun</button></div>
+<p id="msg" role="status"></p>
+<p>Free Fire khule Guild option e jan, UID diye search korun, tarpor join request pathan.</p>
+
+<h2>Apply form</h2>
+<form id="form">
+<label for="n">Apnar naam</label><input id="n" required>
+<label for="g">Game UID</label><input id="g" required inputmode="numeric" pattern="[0-9]{6,14}" title="Shudhu number din">
+<label for="r">Rank</label><input id="r" required placeholder="Jemon: Heroic">
+<button class="btn">Messenger e apply pathan</button>
+<p id="out" role="status"></p>
+</form>
+<footer>ᴢᴇɴ&nbsp;&nbsp;&nbsp;x&nbsp;&nbsp;&nbsp;ᴇʟɪᴛᴇ</footer>
+</main>
+<script>
+// Ekhane apnar tottho bosan
+const GUILD_UID = "3108960810";      // jemon "1234567890"
+const MESSENGER = "sa.riyar.a.me.saiem";      // Facebook username, jemon "rahim.gamer"
+
+const $ = id => document.getElementById(id);
+$("uid").textContent = GUILD_UID || "Shiggroi asche";
+$("copy").onclick = async () => {
+  if (!GUILD_UID) { $("msg").textContent = "Guild UID ekhono add kora hoy ni."; return; }
+  try { await navigator.clipboard.writeText(GUILD_UID); $("msg").textContent = "UID copy hoyeche."; }
+  catch (e) { $("msg").textContent = "Copy holo na. UID ta chepe dhore copy korun."; }
+};
+$("form").onsubmit = async e => {
+  e.preventDefault();
+  if (!MESSENGER) { $("out").textContent = "Messenger ekhono add kora hoy ni."; return; }
+  const text = `Guild e join korte chai\nNaam: ${$("n").value}\nGame UID: ${$("g").value}\nRank: ${$("r").value}`;
+  const url = "https://m.me/" + MESSENGER;
+  let note = "Lekha copy hoyeche. Messenger e paste kore send korun.";
+  try { await navigator.clipboard.writeText(text); }
+  catch (err) { note = "Ei lekha copy kore Messenger e pathan:\n" + text; }
+  const p = document.createElement("span");
+  p.style.cssText = "display:block;white-space:pre-wrap";
+  p.textContent = note;
+  const a = document.createElement("a");
+  a.href = url; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Messenger khulte ekhane chapun";
+  $("out").replaceChildren(p, a);
+};
+</script>
+</body>
+</html>
